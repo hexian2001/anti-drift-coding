@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-Drift Coding"
+  short_description: "Lean anti-drift coding for personal vibe workflows"
+  default_prompt: "Use $anti-drift-coding to handle this task in the lightest safe mode, escalating only when scope, risk, or external uncertainty requires it."
